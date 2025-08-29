@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Configurações básicas da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Meu Portfólio</title>
+    <!-- Link para o arquivo CSS -->
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <!-- Cabeçalho com navegação -->
+    <header>
+        <div class="container">
+            <nav>
+                <!-- Logo/Nome do site -->
+                <a href="index.html" class="logo">Meu Portfólio</a>
+                <!-- Menu de navegação -->
+                <ul class="nav-menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre Mim</a></li>
+                    <li><a href="formacao.html">Formação</a></li>
+                    <li><a href="portfolio.html" class="active">Portfólio</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal da página -->
+    <main>
+        <div class="container">
+            <!-- Título da página -->
+            <section class="content">
+                <h1>Meu Portfólio</h1>
+                <p>
+                    Aqui você encontra uma seleção dos meus principais projetos desenvolvidos 
+                    durante minha jornada acadêmica e pessoal. Cada projeto representa um 
+                    aprendizado e uma evolução nas minhas habilidades técnicas.
+                </p>
+            </section>
+
+            <!-- Seção de Projetos Web -->
+            <section class="content">
+                <h2>Projetos de Desenvolvimento Web</h2>
+                
+                <div class="cards-grid">
+                    <!-- Projeto 1: Site de Receitas -->
+                    <div class="card">
+                        <h3>🍳 Site de Receitas Culinárias</h3>
+                        <p><strong>Tecnologias:</strong> HTML5, CSS3, JavaScript</p>
+                        <p><strong>Data:</strong> Março 2024</p>
+                        <p>
+                            Site responsivo para compartilhamento de receitas culinárias com 
+                            sistema de busca, categorização e interface intuitiva. Inclui 
+                            funcionalidades como filtros por ingredientes e tempo de preparo.
+                        </p>
+                        <p><strong>Funcionalidades:</strong></p>
+                        <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                            <li>Design responsivo para mobile e desktop</li>
+                            <li>Sistema de busca dinâmica</li>
+                            <li>Galeria de imagens interativa</li>
+                            <li>Formulário para envio de receitas</li>
+                        </ul>
+                        <p><strong>Aprendizados:</strong> Manipulação do DOM, eventos JavaScript, 
+                        design responsivo e otimização de imagens.</p>
+                    </div>
+
+                    <!-- Projeto 2: Landing Page -->
+                    <div class="card">
+                        <h3>🚀 Landing Page para Startup</h3>
+                        <p><strong>Tecnologias:</strong> HTML5, CSS3, JavaScript</p>
+                        <p><strong>Data:</strong> Janeiro 2024</p>
+                        <p>
+                            Landing page moderna e atrativa para uma startup fictícia de 
+                            tecnologia, com foco em conversão e experiência do usuário. 
+                            Inclui animações suaves e call-to-actions estratégicos.
+                        </p>
+                        <p><strong>Funcionalidades:</strong></p>
+                        <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                            <li>Animações CSS e JavaScript</li>
+                            <li>Formulário de newsletter</li>
+                            <li>Seção de depoimentos</li>
+                            <li>Menu de navegação fixo</li>
+                        </ul>
+                        <p><strong>Aprendizados:</strong> Animações CSS, UX/UI design, 
+                        otimização para conversão e performance web.</p>
+                    </div>
+
+                    <!-- Projeto 3: Calculadora -->
+                    <div class="card">
+                        <h3>🧮 Calculadora Científica</h3>
+                        <p><strong>Tecnologias:</strong> HTML5, CSS3, JavaScript</p>
+                        <p><strong>Data:</strong> Dezembro 2023</p>
+                        <p>
+                            Calculadora científica completa com interface moderna e 
+                            funcionalidades avançadas. Suporta operações básicas, 
+                            trigonométricas e logarítmicas.
+                        </p>
+                        <p><strong>Funcionalidades:</strong></p>
+                        <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                            <li>Operações matemáticas básicas e avançadas</li>
+                            <li>Histórico de cálculos</li>
+                            <li>Modo científico e básico</li>
+                            <li>Suporte a teclado</li>
+                        </ul>
+                        <p><strong>Aprendizados:</strong> Lógica de programação, tratamento 
+                        de eventos, validação de dados e matemática aplicada.</p>
+                    </div>
+
+                    <!-- Projeto 4: Sistema de Tarefas -->
+                    <div class="card">
+                        <h3>📝 Sistema de Gerenciamento de Tarefas</h3>
+                        <p><strong>Tecnologias:</strong> HTML5, CSS3, JavaScript, LocalStorage</p>
+                        <p><strong>Data:</strong> Fevereiro 2024</p>
+                        <p>
+                            Aplicação web para gerenciamento de tarefas pessoais com 
+                            persistência de dados no navegador. Interface inspirada 
+                            em metodologias ágeis como Kanban.
+                        </p>
+                        <p><strong>Funcionalidades:</strong></p>
+                        <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                            <li>Criação, edição e exclusão de tarefas</li>
+                            <li>Categorização por prioridade</li>
+                            <li>Filtros e ordenação</li>
+                            <li>Persistência com LocalStorage</li>
+                        </ul>
+                        <p><strong>Aprendizados:</strong> Armazenamento local, CRUD operations, 
+                        gerenciamento de estado e metodologias ágeis.</p>
+                    </div>
+
+                    <!-- Projeto 5: Jogo da Memória -->
+                    <div class="card">
+                        <h3>🎮 Jogo da Memória</h3>
+                        <p><strong>Tecnologias:</strong> HTML5, CSS3, JavaScript</p>
+                        <p><strong>Data:</strong> Novembro 2023</p>
+                        <p>
+                            Jogo da memória interativo com diferentes níveis de dificuldade 
+                            e sistema de pontuação. Interface colorida e animações suaves 
+                            para uma experiência envolvente.
+                        </p>
+                        <p><strong>Funcionalidades:</strong></p>
+                        <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                            <li>Múltiplos níveis de dificuldade</li>
+                            <li>Sistema de pontuação e tempo</li>
+                            <li>Efeitos sonoros e visuais</li>
+                            <li>Ranking de melhores pontuações</li>
+                        </ul>
+                        <p><strong>Aprendizados:</strong> Algoritmos de embaralhamento, 
+                        game logic, animações CSS e áudio em JavaScript.</p>
+                    </div>
+
+                    <!-- Projeto 6: Blog Pessoal -->
+                    <div class="card">
+                        <h3>📰 Blog Pessoal sobre Tecnologia</h3>
+                        <p><strong>Tecnologias:</strong> HTML5, CSS3, JavaScript</p>
+                        <p><strong>Data:</strong> Abril 2024</p>
+                        <p>
+                            Blog responsivo para compartilhamento de artigos sobre 
+                            tecnologia e programação. Inclui sistema de comentários 
+                            simulado e navegação por categorias.
+                        </p>
+                        <p><strong>Funcionalidades:</strong></p>
+                        <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                            <li>Layout de blog responsivo</li>
+                            <li>Sistema de categorias</li>
+                            <li>Busca por artigos</li>
+                            <li>Modo escuro/claro</li>
+                        </ul>
+                        <p><strong>Aprendizados:</strong> Estruturação de conteúdo, 
+                        SEO básico, acessibilidade web e design systems.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de Projetos Acadêmicos -->
+            <section class="content">
+                <h2>Projetos Acadêmicos</h2>
+                
+                <div class="cards-grid">
+                    <!-- Projeto Acadêmico 1 -->
+                    <div class="card">
+                        <h3>🏫 Sistema de Biblioteca Virtual</h3>
+                        <p><strong>Disciplina:</strong> Engenharia de Software</p>
+                        <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript, Diagramas UML</p>
+                        <p><strong>Data:</strong> Maio 2024</p>
+                        <p>
+                            Projeto desenvolvido em equipe para simular um sistema de 
+                            gerenciamento de biblioteca. Inclui documentação completa 
+                            com diagramas UML e prototipagem.
+                        </p>
+                        <p><strong>Contribuições:</strong> Desenvolvimento do front-end, 
+                        criação de wireframes e documentação técnica.</p>
+                    </div>
+
+                    <!-- Projeto Acadêmico 2 -->
+                    <div class="card">
+                        <h3>💰 Calculadora de Investimentos</h3>
+                        <p><strong>Disciplina:</strong> Algoritmos e Programação</p>
+                        <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript</p>
+                        <p><strong>Data:</strong> Março 2024</p>
+                        <p>
+                            Aplicação para cálculo de rendimentos de investimentos 
+                            com diferentes modalidades (poupança, CDB, Tesouro Direto). 
+                            Inclui gráficos comparativos e simulações.
+                        </p>
+                        <p><strong>Aprendizados:</strong> Matemática financeira, 
+                        bibliotecas de gráficos e validação de formulários.</p>
+                    </div>
+
+                    <!-- Projeto Acadêmico 3 -->
+                    <div class="card">
+                        <h3>🌡️ Dashboard de Monitoramento</h3>
+                        <p><strong>Disciplina:</strong> Banco de Dados</p>
+                        <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript, SQL</p>
+                        <p><strong>Data:</strong> Abril 2024</p>
+                        <p>
+                            Dashboard para visualização de dados de sensores IoT 
+                            simulados. Inclui gráficos em tempo real e alertas 
+                            baseados em thresholds configuráveis.
+                        </p>
+                        <p><strong>Aprendizados:</strong> Integração com banco de dados, 
+                        visualização de dados e conceitos de IoT.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de Tecnologias Utilizadas -->
+            <section class="content">
+                <h2>Tecnologias e Ferramentas</h2>
+                <p>
+                    Durante o desenvolvimento dos meus projetos, utilizei diversas 
+                    tecnologias e ferramentas que me permitiram criar soluções 
+                    completas e funcionais:
+                </p>
+                
+                <!-- Grid de tecnologias -->
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>🌐 Front-end</h3>
+                        <ul class="skills-list">
+                            <li>HTML5 Semântico</li>
+                            <li>CSS3 & Flexbox/Grid</li>
+                            <li>JavaScript ES6+</li>
+                            <li>Design Responsivo</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>🛠️ Ferramentas</h3>
+                        <ul class="skills-list">
+                            <li>Visual Studio Code</li>
+                            <li>Git & GitHub</li>
+                            <li>Chrome DevTools</li>
+                            <li>Figma</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>📋 Metodologias</h3>
+                        <ul class="skills-list">
+                            <li>Mobile First</li>
+                            <li>Clean Code</li>
+                            <li>Versionamento Git</li>
+                            <li>Documentação</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de Próximos Projetos -->
+            <section class="content">
+                <h2>Próximos Projetos</h2>
+                <p>
+                    Estou sempre trabalhando em novos projetos para expandir meu 
+                    conhecimento e portfólio. Alguns dos próximos projetos incluem:
+                </p>
+                <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                    <li>E-commerce completo com carrinho de compras</li>
+                    <li>API REST para gerenciamento de usuários</li>
+                    <li>Aplicação React para controle financeiro pessoal</li>
+                    <li>Sistema de chat em tempo real</li>
+                    <li>Progressive Web App (PWA) para produtividade</li>
+                </ul>
+            </section>
+
+            <!-- Call to action -->
+            <section class="content" style="text-align: center;">
+                <h2>Gostou dos Projetos?</h2>
+                <p>
+                    Se você tem interesse em colaborar em algum projeto ou gostaria 
+                    de ver mais detalhes sobre algum trabalho específico, entre em contato!
+                </p>
+                <a href="contato.html" class="btn">Vamos Conversar</a>
+            </section>
+        </div>
+    </main>
+
+    <!-- Rodapé da página -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Meu Portfólio. Todos os direitos reservados. Desenvolvido com HTML e CSS.</p>
+        </div>
+    </footer>
+</body>
+</html>
+

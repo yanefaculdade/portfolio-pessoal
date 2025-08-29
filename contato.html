@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Configurações básicas da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Meu Portfólio</title>
+    <!-- Link para o arquivo CSS -->
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <!-- Cabeçalho com navegação -->
+    <header>
+        <div class="container">
+            <nav>
+                <!-- Logo/Nome do site -->
+                <a href="index.html" class="logo">Meu Portfólio</a>
+                <!-- Menu de navegação -->
+                <ul class="nav-menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre Mim</a></li>
+                    <li><a href="formacao.html">Formação</a></li>
+                    <li><a href="portfolio.html">Portfólio</a></li>
+                    <li><a href="contato.html" class="active">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal da página -->
+    <main>
+        <div class="container">
+            <!-- Título da página -->
+            <section class="content">
+                <h1>Entre em Contato</h1>
+                <p>
+                    Ficarei muito feliz em conversar com você! Se tem alguma oportunidade 
+                    de estágio, projeto interessante, ou simplesmente quer trocar ideias 
+                    sobre tecnologia, não hesite em entrar em contato.
+                </p>
+            </section>
+
+            <!-- Grid com informações de contato e formulário -->
+            <div class="cards-grid">
+                <!-- Formulário de contato -->
+                <div class="card" style="grid-column: span 2;">
+                    <h2>📧 Envie uma Mensagem</h2>
+                    <form id="contatoForm" onsubmit="enviarMensagem(event)">
+                        <!-- Campo Nome -->
+                        <div class="form-group">
+                            <label for="nome">Nome Completo *</label>
+                            <input 
+                                type="text" 
+                                id="nome" 
+                                name="nome" 
+                                required 
+                                placeholder="Digite seu nome completo"
+                            >
+                        </div>
+
+                        <!-- Campo Email -->
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                required 
+                                placeholder="seu.email@exemplo.com"
+                            >
+                        </div>
+
+                        <!-- Campo Assunto -->
+                        <div class="form-group">
+                            <label for="assunto">Assunto</label>
+                            <input 
+                                type="text" 
+                                id="assunto" 
+                                name="assunto" 
+                                placeholder="Assunto da mensagem"
+                            >
+                        </div>
+
+                        <!-- Campo Mensagem -->
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem *</label>
+                            <textarea 
+                                id="mensagem" 
+                                name="mensagem" 
+                                required 
+                                placeholder="Digite sua mensagem aqui..."
+                                rows="6"
+                            ></textarea>
+                        </div>
+
+                        <!-- Botão de envio -->
+                        <button type="submit" class="btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+
+                <!-- Informações de contato -->
+                <div class="card">
+                    <h3>📞 Informações de Contato</h3>
+                    <p><strong>📧 E-mail:</strong></p>
+                    <p>joao.silva@email.com</p>
+                    
+                    <p><strong>📱 Telefone:</strong></p>
+                    <p>(11) 99999-9999</p>
+                    
+                    <p><strong>📍 Localização:</strong></p>
+                    <p>São Paulo - SP, Brasil</p>
+                    
+                    <p><strong>⏰ Disponibilidade:</strong></p>
+                    <p>Segunda a Sexta: 8h às 18h</p>
+                    <p>Resposta em até 24 horas</p>
+                </div>
+            </div>
+
+            <!-- Seção de redes sociais -->
+            <section class="content">
+                <h2>🌐 Redes Sociais e Links</h2>
+                <p>
+                    Você também pode me encontrar nas seguintes plataformas:
+                </p>
+                
+                <div class="cards-grid">
+                    <!-- LinkedIn -->
+                    <div class="card">
+                        <h3>💼 LinkedIn</h3>
+                        <p>
+                            Conecte-se comigo no LinkedIn para acompanhar minha 
+                            trajetória profissional e acadêmica.
+                        </p>
+                        <a href="#" class="btn" target="_blank">Acessar LinkedIn</a>
+                    </div>
+
+                    <!-- GitHub -->
+                    <div class="card">
+                        <h3>💻 GitHub</h3>
+                        <p>
+                            Confira meus repositórios e projetos open source 
+                            no GitHub.
+                        </p>
+                        <a href="#" class="btn" target="_blank">Ver GitHub</a>
+                    </div>
+
+                    <!-- Instagram -->
+                    <div class="card">
+                        <h3>📸 Instagram</h3>
+                        <p>
+                            Acompanhe meu dia a dia e bastidores dos projetos 
+                            no Instagram.
+                        </p>
+                        <a href="#" class="btn" target="_blank">Seguir Instagram</a>
+                    </div>
+
+                    <!-- WhatsApp -->
+                    <div class="card">
+                        <h3>💬 WhatsApp</h3>
+                        <p>
+                            Para conversas mais diretas e rápidas, me chame 
+                            no WhatsApp.
+                        </p>
+                        <a href="#" class="btn" target="_blank">Chamar WhatsApp</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção sobre tipos de colaboração -->
+            <section class="content">
+                <h2>🤝 Como Posso Ajudar</h2>
+                <p>
+                    Estou sempre aberto a novas oportunidades e colaborações. 
+                    Aqui estão algumas formas como podemos trabalhar juntos:
+                </p>
+                
+                <div class="cards-grid">
+                    <!-- Estágios -->
+                    <div class="card">
+                        <h3>🎓 Estágios</h3>
+                        <p>
+                            Procuro oportunidades de estágio em desenvolvimento 
+                            web, front-end ou full-stack para aplicar e expandir 
+                            meus conhecimentos.
+                        </p>
+                    </div>
+
+                    <!-- Projetos Freelance -->
+                    <div class="card">
+                        <h3>💼 Projetos Freelance</h3>
+                        <p>
+                            Disponível para pequenos projetos de desenvolvimento 
+                            web, criação de landing pages e sites institucionais.
+                        </p>
+                    </div>
+
+                    <!-- Colaborações -->
+                    <div class="card">
+                        <h3>🤝 Colaborações</h3>
+                        <p>
+                            Interessado em colaborar em projetos open source, 
+                            hackathons e iniciativas da comunidade tech.
+                        </p>
+                    </div>
+
+                    <!-- Mentoria -->
+                    <div class="card">
+                        <h3>📚 Troca de Conhecimento</h3>
+                        <p>
+                            Sempre disposto a aprender com profissionais experientes 
+                            e compartilhar conhecimento com outros estudantes.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de FAQ -->
+            <section class="content">
+                <h2>❓ Perguntas Frequentes</h2>
+                
+                <div class="card">
+                    <h3>Qual é o seu tempo de resposta?</h3>
+                    <p>
+                        Normalmente respondo e-mails e mensagens em até 24 horas. 
+                        Para assuntos urgentes, prefira o WhatsApp.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Você está disponível para trabalho remoto?</h3>
+                    <p>
+                        Sim! Estou totalmente adaptado ao trabalho remoto e tenho 
+                        experiência com ferramentas de colaboração online.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Quais tipos de projetos você aceita?</h3>
+                    <p>
+                        Aceito projetos de desenvolvimento web front-end, criação 
+                        de sites institucionais, landing pages e pequenas aplicações web.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Você tem disponibilidade para estágio?</h3>
+                    <p>
+                        Sim! Estou ativamente procurando oportunidades de estágio 
+                        para aplicar meus conhecimentos e ganhar experiência prática.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Call to action final -->
+            <section class="content" style="text-align: center;">
+                <h2>🚀 Vamos Criar Algo Incrível Juntos!</h2>
+                <p>
+                    Seja qual for sua ideia ou projeto, ficarei feliz em conversar 
+                    e ver como posso contribuir. Não hesite em entrar em contato!
+                </p>
+                <a href="#contatoForm" class="btn">Enviar Mensagem Agora</a>
+            </section>
+        </div>
+    </main>
+
+    <!-- Rodapé da página -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Meu Portfólio. Todos os direitos reservados. Desenvolvido com HTML e CSS.</p>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript para o formulário -->
+    <script>
+        // Função para enviar mensagem (simulação)
+        function enviarMensagem(event) {
+            // Previne o envio padrão do formulário
+            event.preventDefault();
+            
+            // Obtém os valores dos campos
+            const nome = document.getElementById('nome').value;
+            const email = document.getElementById('email').value;
+            const assunto = document.getElementById('assunto').value;
+            const mensagem = document.getElementById('mensagem').value;
+            
+            // Validação básica
+            if (!nome || !email || !mensagem) {
+                alert('Por favor, preencha todos os campos obrigatórios.');
+                return;
+            }
+            
+            // Validação de email
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('Por favor, insira um e-mail válido.');
+                return;
+            }
+            
+            // Simulação de envio bem-sucedido
+            alert(`Obrigado, ${nome}! Sua mensagem foi enviada com sucesso. Retornarei em breve!`);
+            
+            // Limpa o formulário
+            document.getElementById('contatoForm').reset();
+        }
+        
+        // Adiciona efeito de foco nos campos do formulário
+        document.addEventListener('DOMContentLoaded', function() {
+            const inputs = document.querySelectorAll('input, textarea');
+            
+            inputs.forEach(input => {
+                input.addEventListener('focus', function() {
+                    this.style.borderColor = '#3498db';
+                    this.style.boxShadow = '0 0 5px rgba(52, 152, 219, 0.3)';
+                });
+                
+                input.addEventListener('blur', function() {
+                    this.style.borderColor = '#ecf0f1';
+                    this.style.boxShadow = 'none';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
